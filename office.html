@@ -59,7 +59,7 @@ main>section:first-child{border:0}
 <style>
 #man .sw{display:grid;grid-template-columns:1fr 1fr;margin:14px 0 10px;border-radius:18px;overflow:hidden;background:var(--fill)}
 #man .sw button{min-height:150px;border:0;background:none;font-size:32px;font-weight:800;color:var(--soft);transition:background .2s,color .2s}
-#man .sw button:hover{color:var(--ink)}
+#man .sw button:not([aria-pressed=true]):hover{color:var(--ink)}
 #man .sw button:focus-visible{outline-offset:-6px}
 #man .sw [aria-pressed=true]{color:#fff}
 #man .sw [aria-pressed=true]:focus-visible{outline-color:#fff}
