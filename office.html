@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>مكتب المدير العام</title>
 <meta name="robots" content="noindex">
-<meta name="claude:search" content="صفحة المدير والسكرتير: تغيير الحالة، والموافقة على دخول الموظفين، وقائمة المنتظرين، والمواعيد وتقريرها. نسخة تجريبية ببيانات وهمية.">
+<meta name="claude:search" content="صفحة المدير والسكرتير: تغيير الحالة، والموافقة على دخول الموظفين، وقائمة المنتظرين، والمواعيد وتقريرها.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#021d5b">
 <link rel="manifest" href="office.webmanifest">
@@ -37,7 +37,7 @@ input::placeholder{color:var(--soft);opacity:1}
 <body>
 <style>
 header{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;padding:10px 20px;border-bottom:1px solid var(--line)}
-header img{width:auto;height:76px;margin-inline-end:8px}:root[data-theme=dark] header img{filter:brightness(0) invert(1)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) header img{filter:brightness(0) invert(1)}}header h1{font-size:19px;flex:none}header small{flex:1 1 200px}@media(max-width:560px){header img{height:60px;margin:0}header h1{flex:1 1 calc(100% - 130px)}header small{flex:1 1 100%}header .b{padding-inline:12px}}
+header img{width:auto;height:76px;margin-inline-end:8px}:root[data-theme=dark] header img{filter:brightness(0) invert(1)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) header img{filter:brightness(0) invert(1)}}header h1{font-size:19px;flex:none}.sp{flex:1}#net{padding:10px 20px}[hidden]{display:none!important}body:not([data-in]) :is(nav,main,#out){display:none!important}body[data-role=manager] :is(#sec,nav),body[data-role=secretary] :is(#man,nav){display:none!important}body:is([data-role=manager],[data-role=secretary]) main{grid-template-columns:minmax(0,680px);justify-content:center}body:is([data-role=manager],[data-role=secretary]) main>section{border:0}@media(max-width:560px){header img{height:60px;margin:0}header h1{flex:1 1 calc(100% - 130px)}.sp{display:none}header .b{padding-inline:12px}}
 nav{display:none;gap:4px;padding:8px 16px;border-bottom:1px solid var(--line)}
 nav button{flex:1 1 auto;white-space:nowrap;padding:0 8px;min-height:46px;border:0;border-radius:10px;background:none;font-weight:700;color:var(--soft)}
 nav button[aria-pressed=true]{background:var(--fill);color:var(--ink)}
@@ -48,7 +48,12 @@ main>section:first-child{border:0}
 .who{font-size:16px;font-weight:700;color:var(--soft)}
 @media(max-width:760px){nav{display:flex}main{grid-template-columns:minmax(0,1fr)}main>section{border:0}main>section:not(.on){display:none!important}#man,#sec{width:100%;max-width:640px;margin-inline:auto}}
 </style>
-<header><img src="logo.png" alt="شركة الأندلس التعليمية" width="560" height="321"><h1>مكتب المدير العام</h1><small>نسخة تجريبية، الأسماء والمواعيد وهمية</small><a class="b" id="toemp" href="./">صفحة الموظف</a><button class="b" id="reset">ابدأ من جديد</button></header>
+<header><img src="logo.png" alt="شركة الأندلس التعليمية" width="560" height="321"><h1>مكتب المدير العام</h1><span class="sp"></span><a class="b" id="toemp" href="./">صفحة الموظف</a><button class="b" id="out">خروج</button></header>
+<p id="net" role="alert" hidden>انقطع الاتصال، وقد تكون المعلومات قديمة. نعيد المحاولة تلقائيًا.</p>
+<style>
+#login{width:100%;max-width:400px;margin:auto;padding:32px 20px;display:grid;gap:16px}#login p{color:var(--soft)}#login #lerr{color:var(--redt);min-height:1.5em}#lgo{min-height:52px}
+</style>
+<form id="login" hidden novalidate><h2>دخول المدير والسكرتير</h2><label>البريد<input id="lmail" name="email" type="email" autocomplete="username" spellcheck="false" dir="ltr"></label><label>كلمة المرور<input id="lpass" name="password" type="password" autocomplete="current-password" dir="ltr"></label><p id="lerr" role="alert"></p><button class="b go" id="lgo">دخول</button></form>
 <nav id="nav" aria-label="اختر الشاشة"></nav>
 <main>
 <style>
@@ -93,6 +98,8 @@ section h2{margin-top:32px}
 </main>
 <div id="paper"></div>
 <div id="toast" role="status" hidden><span></span><button id="undo">تراجع</button></div>
+<script src="supabase.js"></script>
+<script src="config.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

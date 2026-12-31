@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>حالة المدير العام</title>
-<meta name="claude:search" content="صفحة الموظف في شركة الأندلس التعليمية: باب مقوّس يُفتح على خلفية خضراء عندما يكون المدير متاحًا، ويُغلق على خلفية حمراء عندما يكون مشغولًا. يطلب الموظف الدخول ويتابع طلبه. نسخة تجريبية.">
+<meta name="claude:search" content="صفحة الموظف في شركة الأندلس التعليمية: باب مقوّس يُفتح على خلفية خضراء عندما يكون المدير متاحًا، ويُغلق على خلفية حمراء عندما يكون مشغولًا. يطلب الموظف الدخول ويتابع طلبه.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#021d5b">
 <link rel="manifest" href="manifest.webmanifest">
@@ -53,7 +53,7 @@ input::placeholder{color:#55617d;opacity:1}
 .steps li::after{content:"";position:absolute;top:2px;inset-inline-start:0;width:18px;height:18px;border-radius:50%;border:3px solid #fff;background:var(--navy)}
 .steps .did::after{background:#fff}.steps .did:not([aria-current])::before{background:#fff}
 .steps li:last-child::before{display:none}.steps [aria-current]{font-weight:800}
-footer{background:var(--navy);padding:10px 20px max(10px,env(safe-area-inset-bottom));font-size:16px;text-align:center}
+#net{background:var(--navy);padding:10px 20px max(10px,env(safe-area-inset-bottom));font-size:17px;text-align:center}#net[hidden]{display:none}
 @media(max-width:700px){main{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;gap:0;padding:0 20px;align-items:start}.door{order:0;height:min(36vh,300px);margin-top:20px;align-self:start}.txt{align-self:start;max-width:none;padding-block:14px 24px}#big{font-size:76px}#sub{font-size:21px}#act{margin-top:16px}header img{height:50px}}
 </style>
 <main>
@@ -67,9 +67,10 @@ footer{background:var(--navy);padding:10px 20px max(10px,env(safe-area-inset-bot
 <g class="leaf r"><path fill="#021d5b" d="M150 30H254V380H150Z"/><path fill="#0d2f80" d="M166 352V190C166 158 186 140 202 124C218 140 238 158 238 190V352Z"/><path fill="none" stroke="#4d6bb5" stroke-width="3" d="M180 336V196C180 174 192 160 202 150C212 160 224 174 224 196V336Z"/><circle cx="159" cy="262" r="5" fill="#d9b766"/></g>
 </g>
 </svg>
-<div class="txt"><div role="status"><p id="big">…</p><p id="sub"></p></div><div id="act"></div></div>
+<div class="txt"><div role="status"><p id="big">لحظة…</p><p id="sub">نتحقق من حالة المدير</p></div><div id="act"></div></div>
 </main>
-<footer>نسخة تجريبية، لا يصل الطلب إلى المدير بعد</footer>
-<script src="app.js"></script>
+<p id="net" role="alert" hidden>انقطع الاتصال. قد لا تكون الحالة محدَّثة.</p>
+<script src="config.js"></script>
+<script src="employee.js"></script>
 </body>
 </html>
