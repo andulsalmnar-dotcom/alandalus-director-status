@@ -9,3 +9,5 @@
 الأسماء والمواعيد وهمية. تُحفظ البيانات في متصفح كل مستخدم، ولا تنتقل بين الأجهزة. ربط Google Calendar وOutlook وPlanner تمثيل فقط.
 
 الموقع صفحة ثابتة بلا خطوات بناء. افتح `index.html` لتشغيله.
+
+الموقع: https://andulsalmnar-dotcom.github.io/alandalus-director-status/
