@@ -10,4 +10,6 @@
 
 الموقع صفحة ثابتة بلا خطوات بناء. افتح `index.html` لتشغيله.
 
-الموقع: https://andulsalmnar-dotcom.github.io/alandalus-director-status/
+صفحة الموظفين: https://andulsalmnar-dotcom.github.io/alandalus-director-status/
+
+صفحة المدير والسكرتير: https://andulsalmnar-dotcom.github.io/alandalus-director-status/office.html
